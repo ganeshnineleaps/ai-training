@@ -1,0 +1,63 @@
+
+[
+  {
+    "id": "faq01",
+    "question": "How long does delivery take?",
+    "answer": "Standard delivery usually takes 3 to 7 business days. Delivery time may vary by location."
+  },
+  {
+    "id": "faq02",
+    "question": "How can I track my order?",
+    "answer": "After your order ships, you will receive a tracking link by email or SMS. Use that link to check the shipment status."
+  },
+  {
+    "id": "faq03",
+    "question": "Can I cancel my order?",
+    "answer": "You can request cancellation before the order is shipped. Once shipped, cancellation may not be available."
+  },
+  {
+    "id": "faq04",
+    "question": "What is your return policy?",
+    "answer": "Eligible items can be returned within 7 days of delivery, provided they are unused and in their original packaging."
+  },
+  {
+    "id": "faq05",
+    "question": "How do I request a return?",
+    "answer": "Contact customer support with your order ID and reason for return. Support will provide return instructions."
+  },
+  {
+    "id": "faq06",
+    "question": "When will I receive my refund?",
+    "answer": "Refunds are processed after the returned item is received and inspected. It may take 5 to 7 business days for the refund to appear."
+  },
+  {
+    "id": "faq07",
+    "question": "What payment methods are accepted?",
+    "answer": "We accept credit cards, debit cards, UPI, and cash on delivery where available."
+  },
+  {
+    "id": "faq08",
+    "question": "Is cash on delivery available?",
+    "answer": "Cash on delivery is available for eligible products and delivery locations. Availability is shown during checkout."
+  },
+  {
+    "id": "faq09",
+    "question": "What should I do if my order arrives damaged?",
+    "answer": "Contact customer support within 48 hours of delivery. Include your order ID and photos of the damaged item and packaging."
+  },
+  {
+    "id": "faq10",
+    "question": "Can I change my delivery address?",
+    "answer": "You may request an address change before the order is shipped. Contact customer support as soon as possible."
+  },
+  {
+    "id": "faq11",
+    "question": "Do you offer free shipping?",
+    "answer": "Free shipping may be available for orders above the minimum amount shown during checkout."
+  },
+  {
+    "id": "faq12",
+    "question": "How can I contact customer support?",
+    "answer": "Contact customer support through the Help or Contact Us section on the shopping website."
+  }
+]
